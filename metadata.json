@@ -1,0 +1,5 @@
+{
+  "name": "VoltValidator AI",
+  "description": "An intelligent cable design validation tool for engineers. Extract specifications from text and evaluate safety and standards compliance using Gemini AI.",
+  "requestFramePermissions": []
+}
